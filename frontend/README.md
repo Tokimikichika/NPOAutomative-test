@@ -52,3 +52,4 @@ npm run build
 
 Чтобы изменить URL API, отредактируйте переменную `API_URL` в файле `src/App.vue`.
 
+
