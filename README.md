@@ -1,4 +1,4 @@
-# Test18 - Full Stack Application
+# Full Stack Application
 
 Полнофункциональное приложение для нагрузочного тестирования API с оптимизациями.
 
@@ -177,5 +177,6 @@ docker-compose up --build
 ## Лицензия
 
 MIT
+
 
 
